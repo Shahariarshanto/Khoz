@@ -1,0 +1,6 @@
+pyTelegramBotAPI==4.21.0
+openai==1.54.0
+ddgs==6.2.4
+trafilatura==1.12.2
+python-dotenv==1.0.1
+requests==2.32.3
